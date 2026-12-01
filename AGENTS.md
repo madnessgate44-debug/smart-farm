@@ -1,3 +1,5 @@
+Read madnessgate44-debug/claude-second-brain/AGENTS.md first (shared memory), then docs/BUILD-METHOD.md.
+
 # Repository Agent Instructions
 
 ## Mandatory Engineering Execution OS
